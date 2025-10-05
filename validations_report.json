@@ -1,0 +1,58 @@
+{
+  "created_at_nulls": {
+    "total": 12015,
+    "nulls": 0,
+    "nulls_pct": 0.0
+  },
+  "check_in_nulls": {
+    "total": 12015,
+    "nulls": 0,
+    "nulls_pct": 0.0
+  },
+  "check_out_nulls": {
+    "total": 12015,
+    "nulls": 0,
+    "nulls_pct": 0.0
+  },
+  "check_out_leq_check_in": {
+    "count": 167,
+    "pct": 0.013899292550977944
+  },
+  "nights_mismatch": {
+    "checked": 12015,
+    "mismatch_count": 134,
+    "mismatch_pct": 0.011152725759467333
+  },
+  "price_uah_leq_0": {
+    "count": 128,
+    "pct": 0.010653349979192676
+  },
+  "currency_valid": {
+    "unique_currency_clean": [
+      "EUR",
+      "UAH",
+      "USD"
+    ]
+  },
+  "board_invalid": {
+    "count": 0,
+    "pct": 0.0
+  },
+  "full_duplicates_remaining": 0,
+  "rating_bad": {
+    "bad_numeric_count": 63,
+    "non_numeric_count": 4771
+  },
+  "bot_reviews": {
+    "count": 658,
+    "pct": 0.05476487723678735
+  },
+  "guests_total_invalid": {
+    "count": 60,
+    "pct": 0.004993757802746567
+  },
+  "approx_changes_count_sum": {
+    "sum_counts": 86426,
+    "rows_total": 12015
+  }
+}
